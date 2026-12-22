@@ -1,12 +1,14 @@
 # Weaponized Interrogatives: Rhetorical Questions Pragmatics & Four-Register Corpus Dataset (4.84M Sentences)
 
 [![Study Page](https://img.shields.io/badge/Working_Paper-XOE--WP--2026--03-0369a1)](https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/)
+[![DOI](https://img.shields.io/badge/DOI-10.17613%2Fnr6r8--84x79-0284c7)](https://doi.org/10.17613/nr6r8-84x79)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8638--2870-a6ce39)](https://orcid.org/0009-0003-8638-2870)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-green.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Live Corpus](https://img.shields.io/badge/Live_Corpus-4.84M_Sentences-0ea5e9)](https://www.xoenglish.com/corpus/)
 
 Open replication package and 8-page empirical study by **Owen Lee** ([ORCID 0009-0003-8638-2870](https://orcid.org/0009-0003-8638-2870)), investigating how English speakers deploy rhetorical interrogatives to seize conversational dominance, trigger moral guilt-tripping, and reverse third-party empathy across **4,842,274** indexed sentences (**8,241** works) in the [XO English Multimodal Corpus](https://www.xoenglish.com/).
 
+- **Official DataCite DOI**: [10.17613/nr6r8-84x79](https://doi.org/10.17613/nr6r8-84x79) ([Knowledge Commons Works Record](https://works.hcommons.org/records/nr6r8-84x79))
 - **Canonical Interactive Study & Full PDF**: [https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/](https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/)
 - **Download 8-Page Manuscript PDF**: [`XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf`](./XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf) (also hosted at [https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf](https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf))
 - **Prior Companion Studies**: [Paper 1 (Zenodo DOI 10.5281/zenodo.25446315)](https://doi.org/10.5281/zenodo.25446315) · [Paper 2 (Figshare DOI 10.6084/m9.figshare.35444551)](https://doi.org/10.6084/m9.figshare.35444551) · [KCWorks DOI 10.17613/5zthy-eaf47](https://doi.org/10.17613/5zthy-eaf47)
