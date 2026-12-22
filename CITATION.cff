@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this study or dataset, please cite it using the metadata below."
+title: "Weaponized Interrogatives: Pragmatic Mechanisms of Guilt-Inducing and Dominance-Seizing Rhetorical Questions Across a 4.84-Million-Sentence Multimodal English Corpus"
+type: dataset
+authors:
+  - family-names: "Lee"
+    given-names: "Owen"
+    orcid: "https://orcid.org/0009-0003-8638-2870"
+    affiliation: "XO English Corpus Research Group"
+date-released: "2026-12-23"
+version: "1.0.0"
+license: "CC-BY-4.0"
+url: "https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/"
+repository-code: "https://github.com/xoenglish/rhetorical-questions-pragmatics-corpus"
+keywords:
+  - rhetorical questions
+  - pragmatics
+  - guilt-tripping
+  - epistemic dominance
+  - register variation
+  - corpus linguistics
+  - TESOL
