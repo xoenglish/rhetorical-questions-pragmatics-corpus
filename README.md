@@ -10,6 +10,9 @@ Open replication package and 8-page empirical study by **Owen Lee** ([ORCID 0009
 
 - **Official DOIs**: **CERN Zenodo** [`10.5281/zenodo.25537340`](https://doi.org/10.5281/zenodo.25537340) · **Knowledge Commons Works** [`10.17613/nr6r8-84x79`](https://doi.org/10.17613/nr6r8-84x79)
 - **Figshare Official DOI**: [`10.6084/m9.figshare.35471269`](https://doi.org/10.6084/m9.figshare.35471269)
+- **Hugging Face Dataset (CC BY 4.0)**: https://huggingface.co/datasets/xoenglish/xoenglish-rhetorical-questions-pragmatics
+- **Kaggle Dataset (CC BY 4.0)**: https://www.kaggle.com/datasets/xoenglish/rhetorical-questions-pragmatics-corpus
+- **Internet Archive Permanent Mirror**: https://archive.org/details/xoenglish-rhetorical-questions-pragmatics-2026
 - **Canonical Interactive Study & Full PDF**: [https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/](https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/)
 - **Download 8-Page Manuscript PDF**: [`XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf`](./XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf) (also hosted at [https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf](https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/XO_English_Weaponized_Interrogatives_Rhetorical_Questions_2026.pdf))
 - **Prior Companion Studies**: [Paper 1 (Zenodo DOI 10.5281/zenodo.25446315)](https://doi.org/10.5281/zenodo.25446315) · [Paper 2 (Figshare DOI 10.6084/m9.figshare.35444551)](https://doi.org/10.6084/m9.figshare.35444551) · [KCWorks DOI 10.17613/5zthy-eaf47](https://doi.org/10.17613/5zthy-eaf47)
